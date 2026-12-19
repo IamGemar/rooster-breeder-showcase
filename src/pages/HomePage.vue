@@ -25,7 +25,7 @@ const featured = computed(() =>
 
         <div class="hero-actions">
           <RouterLink class="btn btn-primary" to="/roosters">
-            Explore our roosters
+            Explore our gamefowls
             <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
           </RouterLink>
 
@@ -110,7 +110,7 @@ const featured = computed(() =>
   <section class="section-block container values-section">
     <SectionHeading
       eyebrow="WHAT TO EXPECT"
-      title="A straightforward way to find your next bird"
+      title="A straightforward way to find your next fowl"
       description="The information you need, without the noise."
       centered
     />
@@ -119,7 +119,7 @@ const featured = computed(() =>
       <article>
         <span class="value-number">01</span>
         <h3>Clear listings</h3>
-        <p>Each rooster has its own page for photographs, description, price, and available specifications.</p>
+        <p>Each gamefowl has its own page for photographs, description, price, and available specifications.</p>
       </article>
 
       <article>
