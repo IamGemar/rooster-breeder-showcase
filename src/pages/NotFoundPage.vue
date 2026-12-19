@@ -1,0 +1,1 @@
+<template><section class="container not-found"><span class="eyebrow">404 / PAGE NOT FOUND</span><h1>Looks like this path wandered off.</h1><p>The page you're looking for may have moved or no longer exists.</p><RouterLink class="btn btn-primary" to="/">Back to home</RouterLink></section></template>
