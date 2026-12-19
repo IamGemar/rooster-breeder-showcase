@@ -10,8 +10,8 @@ export const products = [
         name: 'White Kelso',
         breed: 'Kelso',
         price: 2000,
-        description: 'This is sample listing copy for demonstration purposes. Add a factual description of the bird, its temperament, lineage information where appropriate, and any details a prospective buyer should know.',
-        shortDescription: 'Demonstration listing with editable description and specifications.',
+        description: 'This broad cock have a strong emotional intelligence, balance diet, and is good source of protein. This can also be cooked in medium to low heat when cooked as adobo.',
+        shortDescription: 'White kelso broad cock with strong sense of humor and have a healthy lifestyle.',
         age: '7 months',
         weight: 'Not provided',
         images: [demoImage, imageTwo],
@@ -20,18 +20,18 @@ export const products = [
         featured: true,
         dateAdded: '2026-12-01',
         additionalSpecifications: {
-            'Listing type': 'Demonstration content'
+            'Listing type': 'For Sale'
         }
     },
     {
         id: 2,
-        slug: 'sbr-kelso',
-        name: 'SBR Kelso',
-        breed: 'SBR · Kelso',
+        slug: 'sbr',
+        name: 'Super Brown Red',
+        breed: 'SBR',
         price: 3000,
-        description: 'A second example listing. Replace this description with verified information about this individual rooster. Do not publish unconfirmed age, weight, health, or pedigree claims.',
-        shortDescription: 'A sample rooster profile ready for your real inventory details.',
-        age: 'Not provided',
+        description: 'Advanced gamefowl for AI Fighting, this gamefowl can be used as an AI Agent to learn how to cook tinola and other dishes. Beside with that, this gamefowl also know how to sort an unsorted array with O(1) time and space complexity.',
+        shortDescription: 'Super Brown Red gamefowl with AI Integration and Data Visualization.',
+        age: '8 Months',
         weight: 'Not provided',
         images: [imageTwo, demoImage],
         videoUrl: '',
@@ -39,26 +39,26 @@ export const products = [
         featured: true,
         dateAdded: '2026-11-25',
         additionalSpecifications: {
-            'Listing type': 'Demonstration content'
+            'Listing type': 'For Sale'
         }
     },
     {
         id: 3,
         slug: 'sweater-01',
         name: 'Sweater',
-        breed: 'Seater',
+        breed: 'Sweater',
         price: 2500,
-        description: 'Demonstration content only. Add the rooster’s actual breed or variety, distinguishing characteristics, and any relevant details before publishing.',
-        shortDescription: 'Example catalog entry; all product details are placeholders.',
-        age: 'Not provided',
+        description: 'Breed to stand a cold weather especially every Christmass season. This gamefowl is also better when cooked as fried due to its tender and soft meat.',
+        shortDescription: 'Sweater gamefowl for cold weather. Can be used as shirt or food.',
+        age: '6 Months',
         weight: 'Not provided',
         images: [demoImage],
         videoUrl: '',
-        status: 'Reserved',
+        status: 'Available',
         featured: false,
         dateAdded: '2026-11-18',
         additionalSpecifications: {
-            'Listing type': 'Demonstration content'
+            'Listing type': 'For Sale'
         }
     }
 ]

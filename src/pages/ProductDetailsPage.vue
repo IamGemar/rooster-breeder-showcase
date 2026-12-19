@@ -26,7 +26,7 @@ const related = computed(() =>
         <div class="breadcrumbs">
             <RouterLink to="/">Home</RouterLink>
             <i class="bi bi-chevron-right" aria-hidden="true"></i>
-            <RouterLink to="/roosters">Our roosters</RouterLink>
+            <RouterLink to="/roosters">Our gamefowls</RouterLink>
             <i class="bi bi-chevron-right" aria-hidden="true"></i>
             <span>{{ product.name }}</span>
         </div>
@@ -55,11 +55,6 @@ const related = computed(() =>
                     <div>
                         <span>Age</span>
                         <strong>{{ product.age || 'Not provided' }}</strong>
-                    </div>
-
-                    <div>
-                        <span>Weight</span>
-                        <strong>{{ product.weight || 'Not provided' }}</strong>
                     </div>
 
                     <div v-for="(value, key) in product.additionalSpecifications" :key="key">

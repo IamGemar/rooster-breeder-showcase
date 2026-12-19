@@ -18,7 +18,7 @@ const featured = computed(() =>
       <div class="hero-copy">
         <span class="eyebrow">A BREEDER'S COLLECTION</span>
         <h1>
-          Good birds.<br>
+          Good fowls.<br>
           <span>Clear information.</span>
         </h1>
         <p>{{ business.introduction }}</p>
@@ -64,7 +64,7 @@ const featured = computed(() =>
       />
 
       <RouterLink class="text-link section-more" to="/roosters">
-        View all roosters
+        View all gamefowls
         <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
       </RouterLink>
     </div>
