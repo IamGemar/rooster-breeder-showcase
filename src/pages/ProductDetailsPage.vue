@@ -36,7 +36,7 @@ const related = computed(() =>
 
             <div class="detail-info">
                 <span class="eyebrow">
-                    ROOSTER PROFILE / {{ String(product.id).padStart(3, '0') }}
+                    GAMEFOWL PROFILE / {{ String(product.id).padStart(3, '0') }}
                 </span>
 
                 <div
@@ -65,7 +65,7 @@ const related = computed(() =>
 
                 <ContactButton
                     :product-name="product.name"
-                    label="Inquire about this rooster"
+                    label="Inquire about this gamefowl"
                     block
                 />
 
@@ -77,7 +77,7 @@ const related = computed(() =>
 
         <section v-if="product.videoUrl" class="detail-video">
             <span class="eyebrow">VIDEO</span>
-            <h2>See this rooster in motion</h2>
+            <h2>See this gamefowl in motion</h2>
             <VideoPlayer
                 :url="product.videoUrl"
                 :title="`${product.name} demonstration video`"
@@ -109,7 +109,7 @@ const related = computed(() =>
 
     <section v-else class="container not-found">
         <span class="eyebrow">NOT FOUND</span>
-        <h1>This rooster listing isn't here.</h1>
+        <h1>This gamefowl listing isn't here.</h1>
         <p>The listing may have been removed or the link may be incorrect.</p>
 
         <RouterLink class="btn btn-primary" to="/roosters">

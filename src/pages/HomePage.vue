@@ -58,7 +58,7 @@ const featured = computed(() =>
   <section class="section-block container">
     <div class="section-topline">
       <SectionHeading
-        eyebrow="SELECTED BIRDS"
+        eyebrow="SELECTED FOWLS"
         title="Featured from the collection"
         description="A closer look at selected listings. Contact the owner for current details and availability."
       />
@@ -78,7 +78,7 @@ const featured = computed(() =>
     </div>
 
     <div v-else class="empty-state">
-      There are no featured roosters at the moment.
+      There are no featured gamefowls at the moment.
     </div>
   </section>
 

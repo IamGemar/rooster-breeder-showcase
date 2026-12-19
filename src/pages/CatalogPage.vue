@@ -113,7 +113,7 @@ function resetFilters() {
 
         <div v-else class="empty-state">
             <i class="bi bi-search" aria-hidden="true"></i>
-            <h2>No matching roosters</h2>
+            <h2>No matching gamefowls</h2>
             <p>Try another search term or adjust your filters.</p>
             <button
                 class="btn btn-outline-dark"
